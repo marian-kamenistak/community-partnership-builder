@@ -9,7 +9,7 @@ Version 1.1 · 2026-08-20
 
 Build and price a company partnership with Engineering Leaders Community (ELC): 3,100+ CTOs, VPs of Engineering, engineering managers and tech leads across Prague, Brno, Bratislava and Kraków. Every price this skill surfaces comes live from ELC's published offer catalog — the same generated file the engineeringleaders.io configurator renders — so the numbers you quote can never disagree with the website. Community figures come from ELC's own member base, not survey panels.
 
-**The lever worth knowing first:** inquiries sent through the AI channel get **16% off** the composed package total, applied automatically at submission. The web configurator does not carry this discount. One exception: the Pilot Meetup package keeps its 100% go-bigger credit instead — the two never stack.
+**The lever worth knowing first:** inquiries sent through the AI channel get **16% off** the composed package total, applied automatically at submission. The web configurator does not carry this discount. One exception: the one-off Meetup at your office keeps its 100% go-bigger credit instead — the two never stack.
 
 ## When to use
 
@@ -77,11 +77,11 @@ Tool names below are the MCP names; over REST the same steps are `/api/options`,
 User: "We are a 200-person fintech in Brno, we cannot hire senior backend engineers, budget around €14K."
 
 - `match_package(goal: hiring, budget: solid)` → **Talent reach**, €14,000, 18 default items.
-- `customize_package` turns those ids into named, priced lines. User drops the partnership video, asks what a year looks like → `customize_package` recomputes, `design_journey` places the hosted meetup no earlier than month 3, the conference in April, quarterly LinkedIn posts as a rhythm.
+- `customize_package` turns those ids into named, priced lines. User drops the partnership video, asks what a year looks like → `customize_package` recomputes, `design_journey` places the meetup no earlier than month 3, the conference in April, quarterly LinkedIn posts as a rhythm.
 - User says send it → `request_offer` → itemized offer by email, ELC notified, next step is the founder call.
 
-## Package names (current as of 2026-10-18)
+## Package names (current as of 2026-12-27)
 
-Free (€0) · Leadership Pilot (€2,500) · Starter (€2,700) · Pilot Meetup (€3,500) · Vital (€10,000) · Talent reach (€14,000) · Visibility (€14,000) · Education (€15,000) · Product (€20,000) · LinkedIn (€25,000). Product + category exclusivity is €32,000.
+Free (€0) · Team Seats (€249 a seat) · 12 Angry Managers seats (€990 a seat) · Meetup at your office (€3,000, €5,000 with an ELC venue) · Talent reach (€14,000) · Visibility (€14,000) · Education (€15,000) · Product (€20,000). Product + category exclusivity is €32,000. Vital and LinkedIn left the offer on 2026-12-27. ELC does not share or sell attendee information.
 
 The earlier cosmic ladder (Stardust, Orbit, Nebula, Supernova, Quasar) was purged from the catalog on 2026-08-20 — it survives only on contracts signed before that date. The Hiring package was renamed "Talent reach" the same day (its id and URL are still `hiring`). If you find yourself about to say "Nebula", "Orbit" or "Hiring", you are reading a stale cache: call `get_partnership_options` again.
